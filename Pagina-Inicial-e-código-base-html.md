@@ -5,26 +5,26 @@
 
 ***
 
-Tudo dentro do <head> não aparece na tela, mas é importante para o navegador.
-<meta charset="UTF-8"> -> Define que o site usa caracteres UTF-8 (acentos funcionam corretamente).
+Tudo dentro do head não aparece na tela, mas é importante para o navegador.
+meta charset="UTF-8" -> Define que o site usa caracteres UTF-8 (acentos funcionam corretamente).
 
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+meta name="viewport" content="width=device-width, initial-scale=1.0"
 A parte `width=device-width` define a largura da página para se ajustar à largura da tela do dispositivo (que varia dependendo do dispositivo).
 A parte `initial-scale=1.0` define o nível de zoom inicial quando a página é carregada pela primeira vez no navegador.
 
 ***
 
 
-<link rel="icon" href="img/logoof.png" type="image/x-icon"> ->  Define o ícone que aparece na aba do navegador.
-<link rel="stylesheet" href="style.css"> ->  Importa o arquivo CSS externo para estilizar a página.
+link rel="icon" href="img/logoof.png" type="image/x-icon" ->  Define o ícone que aparece na aba do navegador.
+link rel="stylesheet" href="style.css" ->  Importa o arquivo CSS externo para estilizar a página.
 
 ***
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+link rel="preconnect" href="https://fonts.googleapis.com"
+link rel="preconnect" href="https://fonts.gstatic.com" crossorigin
     Otimiza o carregamento de fontes do Google (deixa mais rápido).
 
 ***
-<script src="script.js" defer></script> ->  Importa um arquivo JavaScript externo. O defer faz o script carregar após o HTML, evitando travamentos.
+script src="script.js" defer ->  Importa um arquivo JavaScript externo. O defer faz o script carregar após o HTML, evitando travamentos.
 
 ***
 
