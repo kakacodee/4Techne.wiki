@@ -32,6 +32,7 @@ script src="script.js" defer ->  Importa um arquivo JavaScript externo. O defer 
 
 ***
 <img width="637" height="189" alt="image" src="https://github.com/user-attachments/assets/e8cfc877-35bc-4289-b211-89f3699f4325" />
+
 Um container (div) chamado topo.
 O logotipo, que é clicável e volta para o inicio do site.
 Um menu de navegação (nav) com links internos:
@@ -44,5 +45,6 @@ E Um ícone de usuário
 ***
 
 <img width="549" height="109" alt="image" src="https://github.com/user-attachments/assets/170ad8b5-069b-40a0-80c4-9bcf444b1edb" />
+
 Um container para o banner principal. 
 e o hr é a divisória padrão do site
